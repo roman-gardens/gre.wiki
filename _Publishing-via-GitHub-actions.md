@@ -88,7 +88,7 @@ Next we'll create a GitHub action that can be used to deploy the test website:
 - Add a new file called something like `.github/workflows/publish-test-a.yml` that contains the following code, making sure to replace the 4 occurrences of "test-a" and "TEST_A" with whatever you called your new repo:
 
 ```yaml
-name: publish to test-a website repo
+name: publish to test-a
 
 on:
   workflow_dispatch:
