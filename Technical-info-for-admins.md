@@ -1,1 +1,1 @@
-* [Publishing via GitHub actions](_Publishing via GitHub actions)
+* [Publishing via GitHub actions](_Publishing-via-GitHub-actions)
