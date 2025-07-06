@@ -62,4 +62,4 @@ The `image` shortcode uses the following parameters:
 * `file` is the name of the image file (usually .jpg or .png) that is stored in the separate `gre-images` repository on GitHub.
 * `caption` is the image caption that will appear below the image.
 * `credit` gives credit to the image photographer, drawing artist, etc.
-* `alt` is usually blank, since the basic information should already be stated in the caption.  However, alt text could contain additional information that would helpful to someone who cannot view the image.
+* `alt` is usually blank, since the basic information should already be stated in the caption.  However, [alt text](https://webaim.org/techniques/alttext/) could contain additional information that would helpful to someone who cannot view the image.
