@@ -8,8 +8,9 @@ The "Gardens of the Roman Empire" (GRE) project files are hosted on GitHub.  To 
 VSCode is a powerful text editor that integrates with GitHub and also has a built-in terminal for running Hugo commands.  GRE editors use VSCode to create and edit garden articles.
 - Download VSCode from https://code.visualstudio.com/
 - Run VSCode
-- Uncheck the box at the bottom that says "Show welcome page on startup"
-- Close the "Welcome" tab
+- If you see the "welcome" page, you can
+    - Uncheck the box at the bottom that says "Show welcome page on startup"
+    - Close the "Welcome" tab
 
 # Git
 
