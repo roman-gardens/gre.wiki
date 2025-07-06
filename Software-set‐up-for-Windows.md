@@ -16,8 +16,8 @@ Git is a version control system that tracks changes to files.  VSCode provides a
 - In the "View" menu, select "Terminal", and enter the following command
     - `winget install --id Git.Git -e --source winget`
 - Set your name and e-mail address with the following commands (substituting your name and e-mail!)
-    - git config --global user.name "John Doe"
-    - git config --global user.email johndoe@example.com
+    - `git config --global user.name "John Doe"`
+    - `git config --global user.email johndoe@example.com`
 
 # Hugo
 
@@ -25,4 +25,4 @@ Hugo is a static website generator.  GRE editors use Hugo to preview the website
 
 - Open VSCode
 - In the "View" menu, select "Terminal", and enter the following command
-    - winget install Hugo.Hugo
+    - `winget install Hugo.Hugo`
