@@ -1,7 +1,11 @@
 # GitHub
 
-The "Gardens of the Roman Empire" (GRE) project files are hosted on GitHub.  To make contributions to GRE, you will need a GitHub account.
-- Sign for GitHub at https://github.com/
+The "Gardens of the Roman Empire" (GRE) project files are hosted on GitHub.  To make contributions to GRE, you will need a (free) GitHub account.
+- Sign up for GitHub at https://github.com/
+
+
+For the next sections, there is also [a short video that demonstrates the following steps:
+<iframe style="float:right" width="245" height="138" src="https://www.youtube.com/embed/ujzkeNbCxJA" title="GRE software setup for Windows" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 # VSCode
 
