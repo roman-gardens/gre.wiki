@@ -1,13 +1,13 @@
-# GitHub
+## GitHub
 
 The "Gardens of the Roman Empire" (GRE) project files are hosted on GitHub.  To make contributions to GRE, you will need a (free) GitHub account.
 - Sign up for GitHub at https://github.com/
 
+# Software Setup
 
-For the next sections, there is also [a short video that demonstrates the following steps:
-<iframe style="float:right" width="245" height="138" src="https://www.youtube.com/embed/ujzkeNbCxJA" title="GRE software setup for Windows" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+For the next sections, there is also [a short video](https://www.youtube.com/watch?v=ujzkeNbCxJA) that demonstrates the following steps
 
-# VSCode
+## VSCode
 
 VSCode is a powerful text editor that integrates with GitHub and also has a built-in terminal for running Hugo commands.  GRE editors use VSCode to create and edit garden articles.
 - Download VSCode from https://code.visualstudio.com/
@@ -16,7 +16,7 @@ VSCode is a powerful text editor that integrates with GitHub and also has a buil
     - Uncheck the box at the bottom that says "Show welcome page on startup"
     - Close the "Welcome" tab
 
-# Git
+## Git
 
 Git is a version control system that tracks changes to files.  VSCode provides a graphical user interface for tracking changes, but requires Git behind the scenes.
 
@@ -27,7 +27,7 @@ Git is a version control system that tracks changes to files.  VSCode provides a
     - `git config --global user.name "John Doe"`
     - `git config --global user.email johndoe@example.com`
 
-# Hugo
+## Hugo
 
 Hugo is a static website generator.  GRE editors use Hugo to preview the website on their local computer before contributing their edits to the project.
 
