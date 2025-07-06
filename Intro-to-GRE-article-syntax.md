@@ -84,3 +84,21 @@ Hugo will convert these into links based on the contents of [keyword.csv](https:
 ![image](https://github.com/user-attachments/assets/dda1d224-91d3-466b-86c0-6ca833a2f500)
 
 Notice that, while the full AAT term is "mosaics (visual works)", it is not necessary to add the parenthetical, unless there are multiple terms in the `keyword.csv` that have the same root (currently, just "exedrae", "podiums", and "triclinia").
+
+# Linked IDs
+
+In addition to keywords, GRE uses IDs to link to placename gazetteers:
+- [Pleiades](https://pleiades.stoa.org/)
+- [TNG (Getty "Thesaurus of Geographic Names")](https://www.getty.edu/research/tools/vocabularies/tgn/)
+
+Additionally, GRE people pages (contributors to the project) uses the following linked data resources:
+- [ORCID (Open Researcher and Contributor ID)](https://orcid.org/)
+- [WorldCat Entities](https://entities.oclc.org/worldcat/entity)
+
+A list of ID shortcodes look like this:
+```
+- {{< id vocab="ORCID" id="0000-0003-1820-6368" name="John Bodel" >}}
+- {{< id vocab="WorldCat" id="E39PBJv8CFc7mdbWrDBjtVPfbd" name="Amina-Aïcha Malek" >}}
+```
+
+![image](https://github.com/user-attachments/assets/28fb1b51-4969-450d-ad7e-04c28ae6bcb9)
