@@ -2,7 +2,7 @@ Each GRE garden article is stored in a single Markdown file which starts with fr
 
 # Front matter
 
-Front matter is metadata that appears at the top of the source file for each page.  Specifically, GRE uses YAML-formatted front matter, and it looks something like this:
+Front matter is the metadata that appears at the top of the source file for each page.  Specifically, GRE uses YAML-formatted front matter, and it looks something like this:
 
 ```
 ---
@@ -30,7 +30,7 @@ The front matter must appear at the very top of the file.  It starts with a line
 * `contributor` is anyone who contributed significantly to the article (for example, the editor of the file)
 * `date` (automatically generated) is the date the file was created
 * `modified` is the date of the latest modification to the file
-* `draft` indicates whether the article is still a draft (if `true`, it will not yet be published to the public website)
+* `draft` indicates whether the article is still a draft, not yet ready for publication
 
 
 # Markdown
@@ -63,3 +63,23 @@ The `image` shortcode uses the following parameters:
 * `caption` is the image caption that will appear below the image.
 * `credit` gives credit to the image photographer, drawing artist, etc.
 * `alt` is usually blank, since the basic information should already be stated in the caption.  However, [alt text](https://webaim.org/techniques/alttext/) could contain additional information that would helpful to someone who cannot view the image.
+
+When Hugo builds the website, it will convert this into more complex HTML code that will display a smaller version of the image (with caption and credit) that can be clicked to view the larger image.
+
+## Keywords
+
+Keywords are terms from a controlled vocabulary that can be used to describe features of a garden.  GRE has chosen Getty's "Art and Architecture Thesaurus" (AAT) as its primary vocabulary for these terms, but also uses Kew Garden's "Plants of the World Online" (POWO) for plant names, and Getty's "Union List of Artist Names" (ULAN) for personal names.
+
+Lists of keyword shortcodes look like this:
+
+```
+- {{< keyword "mosaics" >}}
+- {{< keyword "olive trees" >}}
+- {{< keyword "porticoes" >}}
+```
+
+Hugo will convert these into links based on the contents of [keyword.csv](https://github.com/roman-gardens/gre/blob/main/assets/keywords.csv), automatically figuring out which vocabulary and ID to link to:
+
+![image](https://github.com/user-attachments/assets/8b067ca4-4ee0-4906-ae8f-20de72e40098)
+
+Notice that, while the full AAT term is "mosaics (visual works)", it is not necessary to add the parenthetical, unless there are multiple terms in the `keyword.csv` that have the same root (currently, just "exedrae", "podiums", and "triclinia").
