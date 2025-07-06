@@ -32,4 +32,4 @@ If it says it doesn't recognize the command, try restarting VSCode and running t
 # GitHub
 
 The "Gardens of the Roman Empire" (GRE) project files are hosted on GitHub.  To make contributions to GRE, you will need a (free) GitHub account.
-- Sign up for GitHub at https://github.com/ using the same e-mail that you configured in GitHub above
+- Sign up for GitHub at https://github.com/ (using the same e-mail that you configured in Git above)
