@@ -76,10 +76,11 @@ Lists of keyword shortcodes look like this:
 - {{< keyword "mosaics" >}}
 - {{< keyword "olive trees" >}}
 - {{< keyword "porticoes" >}}
+- {{< keyword "Marcus Aurelius" >}}
 ```
 
 Hugo will convert these into links based on the contents of [keyword.csv](https://github.com/roman-gardens/gre/blob/main/assets/keywords.csv), automatically figuring out which vocabulary and ID to link to:
 
-![image](https://github.com/user-attachments/assets/8b067ca4-4ee0-4906-ae8f-20de72e40098)
+![image](https://github.com/user-attachments/assets/dda1d224-91d3-466b-86c0-6ca833a2f500)
 
 Notice that, while the full AAT term is "mosaics (visual works)", it is not necessary to add the parenthetical, unless there are multiple terms in the `keyword.csv` that have the same root (currently, just "exedrae", "podiums", and "triclinia").
