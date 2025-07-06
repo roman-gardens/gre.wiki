@@ -18,7 +18,7 @@ Git is a version control system that tracks changes to files.  VSCode provides a
 - In VSCode, go to the "View" menu, select "Terminal", and enter the following command
     - `winget install --id Git.Git -e --source winget`
 - Close and restart VSCode (this is necessary for the following commands to work)
-- Set your name and e-mail address with the following commands (these values will be associated with each of your contributions to GRE)
+- Set your name and e-mail address with the following commands (use the same e-mail that you used to sign up for GitHub)
     - `git config --global user.name "John Doe"`
     - `git config --global user.email johndoe@example.com`
 
