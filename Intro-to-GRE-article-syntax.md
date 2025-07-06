@@ -64,7 +64,7 @@ The `image` shortcode uses the following parameters:
 * `credit` gives credit to the image photographer, drawing artist, etc.
 * `alt` is usually blank, since the basic information should already be stated in the caption.  However, [alt text](https://webaim.org/techniques/alttext/) could contain additional information that would helpful to someone who cannot view the image.
 
-When Hugo builds the website, it will convert this into more complex HTML code that will display a smaller version of the image (with caption and credit) that can be clicked to view the larger image.
+When Hugo builds the website, it will convert this into more complex HTML and Javascript code that will display a smaller version of the image (with caption and credit) that can be clicked to view the larger image.
 
 ## Keywords
 
