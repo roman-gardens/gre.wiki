@@ -1,3 +1,5 @@
+Each GRE garden article is stored in a single Markdown file which starts with front matter, and may also contain Hugo shortcodes.  Each of these are described below.
+
 # Front matter
 
 Front matter is metadata that appears at the top of the source file for each page.  Specifically, GRE uses YAML-formatted front matter, and it looks something like this:
@@ -42,3 +44,22 @@ When we are editing the source of a GRE article using Markdown, we only see the 
 On the GRE website, this would be transformed into:
 
 ![image](https://github.com/user-attachments/assets/6d8dcff8-9126-4523-8104-33a12337b028)
+
+# Shortcodes
+
+For the GRE project, we have created some custom Hugo "shortcodes" to help normalize the entry of keywords, images, and linked IDs.  When generating the website, Hugo will process these shortcodes to generate more complex displays of the data.
+
+All shortcodes begin with `{{< ` and end with ` >}}` so that Hugo will recognize them.
+
+## Images
+
+Image shortcodes look like this:
+```
+{{< image file="truemper1.png" caption="Fig. 1: Agora of the Italians, reconstructed plan of the original building (first phase)." credit="Drawing by M. Trümper." alt="" >}}
+```
+
+The `image` shortcode uses the following parameters:
+* `file` is the name of the image file (usually .jpg or .png) that is stored in the separate `gre-images` repository on GitHub.
+* `caption` is the image caption that will appear below the image.
+* `credit` gives credit to the image photographer, drawing artist, etc.
+* `alt` is usually blank, since the basic information should already be stated in the caption.  However, alt text could contain additional information that would helpful to someone who cannot view the image.
