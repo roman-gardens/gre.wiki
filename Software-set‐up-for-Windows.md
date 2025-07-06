@@ -28,3 +28,7 @@ Hugo is a static website generator.  GRE editors use Hugo to preview the website
 
 - In the VSCode terminal, enter the following command
     - `winget install Hugo.Hugo`
+- Test your installation by entering
+    - `hugo version`
+
+If it says it doesn't recognize the command, try restarting VSCode and running the `hugo version` command again.
