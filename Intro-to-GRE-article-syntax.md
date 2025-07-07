@@ -104,3 +104,4 @@ Additionally, GRE people pages (for contributors to the project) uses IDs to lin
 
 ![image](https://github.com/user-attachments/assets/55e85e74-7636-42a8-8d47-899d98cf97e3)
 
+When creating an id shortcode, the name should be the form of the name used by the linked website.
