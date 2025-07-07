@@ -84,7 +84,7 @@ Hugo will convert these into links based on the contents of [keyword.csv](https:
 
 Notice that, while the full AAT term is "mosaics (visual works)", it is not necessary to add the parenthetical in the source code of the page, unless there are multiple terms in the `keyword.csv` that have the same root (currently, just "exedrae", "podiums", and "triclinia").
 
-# Linked IDs
+## Linked IDs
 
 In addition to keywords, GRE uses IDs to link to placename gazetteers:
 - [Pleiades](https://pleiades.stoa.org/)
