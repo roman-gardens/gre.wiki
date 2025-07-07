@@ -67,7 +67,7 @@ When Hugo builds the website, it will convert this into more complex HTML and Ja
 
 ## Keywords
 
-Keywords are terms from a controlled vocabulary that can be used to describe features of a garden.  GRE has chosen Getty's "Art and Architecture Thesaurus" (AAT) as its primary vocabulary for these terms, but also uses Kew Garden's "Plants of the World Online" (POWO) for plant names, and Getty's "Union List of Artist Names" (ULAN) for personal names.
+Keywords are terms from a controlled vocabulary that can be used to describe features of a garden.  GRE has chosen Getty's [Art and Architecture Thesaurus](https://www.getty.edu/research/tools/vocabularies/aat/) (AAT) as its primary vocabulary for these terms, but also uses Kew Garden's [Plants of the World Online](https://powo.science.kew.org/) (POWO) for plant names, and Getty's [Union List of Artist Names](https://www.getty.edu/research/tools/vocabularies/ulan/) (ULAN) for historical personal names.
 
 Lists of keyword shortcodes look like this:
 
@@ -86,15 +86,16 @@ Notice that, while the full AAT term is "mosaics (visual works)", it is not nece
 
 ## Linked IDs
 
-In addition to keywords, GRE uses IDs to link to these placename gazetteers:
-- [Pleiades](https://pleiades.stoa.org/)
-- [TNG (Getty "Thesaurus of Geographic Names")](https://www.getty.edu/research/tools/vocabularies/tgn/)
+In addition to keywords, GRE uses IDs to link to placename gazetteers [Pleiades](https://pleiades.stoa.org/) and Getty's [Thesaurus of Geographic Names)](https://www.getty.edu/research/tools/vocabularies/tgn/) (TGN):
 
-Additionally, GRE people pages (contributors to the project) uses the following linked data resources:
-- [ORCID (Open Researcher and Contributor ID)](https://orcid.org/)
-- [WorldCat Entities](https://entities.oclc.org/worldcat/entity)
+```
+- {{< id vocab="Pleiades" id="579885" name="Athenae" >}}
+- {{< id vocab="TGN" id="7001393" name="Athens (inhabited place)" >}}
+```
 
-A list of ID shortcodes look like this:
+![image](https://github.com/user-attachments/assets/742c3212-026c-44f1-9f7e-4d22035cba98)
+
+Additionally, GRE people pages (for contributors to the project) uses IDs to link to [ORCID](https://orcid.org/) (Open Researcher and Contributor ID) and [WorldCat Entities](https://entities.oclc.org/worldcat/entity):
 ```
 - {{< id vocab="ORCID" id="0000-0002-1628-615X" name="AMINA-AICHA MALEK" >}}
 - {{< id vocab="WorldCat" id="E39PBJv8CFc7mdbWrDBjtVPfbd" name="Amina-Aïcha Malek" >}}
