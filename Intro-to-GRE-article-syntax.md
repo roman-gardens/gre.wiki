@@ -22,7 +22,7 @@ draft: false
 The front matter must appear at the very top of the file.  It starts with a line containing three hyphens `---` and ends with the same.  Each line in the front matter defines a metadata value for the page, as described here:
 
 * `gre_id` (automatically generated) is an internal ID for the article
-* `aliases` (automatically generated) defines any links that will point to this article, in this case a "permalink" containing the ID
+* `aliases` (automatically generated) defines any links that will point to this article, such as a "permalink" containing the ID
 * `type` defines whether the page describes a `garden`, `place`, or `person`
 * `title` is the name of the garden, place, or person being described
 * `latlon` defines a point location for a garden (when known)
