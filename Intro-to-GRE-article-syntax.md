@@ -78,7 +78,7 @@ Lists of keyword shortcodes look like this:
 - {{< keyword "Marcus Aurelius" >}}
 ```
 
-Hugo will convert these into links based on the contents of [keyword.csv](https://github.com/roman-gardens/gre/blob/main/assets/keywords.csv), automatically figuring out which vocabulary and ID to link to:
+GRE uses Hugo to convert these shortcodes into links based on the contents of [keyword.csv](https://github.com/roman-gardens/gre/blob/main/assets/keywords.csv), automatically figuring out which vocabulary and ID to link to:
 
 ![image](https://github.com/user-attachments/assets/dda1d224-91d3-466b-86c0-6ca833a2f500)
 
@@ -86,7 +86,7 @@ Notice that, while the full AAT term is "mosaics (visual works)", it is not nece
 
 ## Linked IDs
 
-In addition to keywords, GRE uses IDs to link to placename gazetteers:
+In addition to keywords, GRE uses IDs to link to these placename gazetteers:
 - [Pleiades](https://pleiades.stoa.org/)
 - [TNG (Getty "Thesaurus of Geographic Names")](https://www.getty.edu/research/tools/vocabularies/tgn/)
 
