@@ -87,7 +87,7 @@ Notice that, while the full AAT term is "mosaics (visual works)", it is not nece
 
 ## Linked IDs
 
-In addition to keywords, GRE uses IDs to link to placename gazetteers [Pleiades](https://pleiades.stoa.org/) and Getty's [Thesaurus of Geographic Names)](https://www.getty.edu/research/tools/vocabularies/tgn/) (TGN):
+In addition to keywords, GRE uses IDs to link to placename gazetteers [Pleiades](https://pleiades.stoa.org/) and Getty's [Thesaurus of Geographic Names](https://www.getty.edu/research/tools/vocabularies/tgn/) (TGN):
 
 ```
 - {{< id vocab="Pleiades" id="579885" name="Athenae" >}}
