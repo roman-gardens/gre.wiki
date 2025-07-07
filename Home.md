@@ -4,4 +4,4 @@ Welcome to the GRE wiki, which will contain documentation for creating, editing,
 
 - [Software setup for Windows](../Software-setup-for-Windows)
 - [Setting up your own copy of GRE](../Setting-up-your-own-copy-of-the-GRE-repo)
-- [Intro to Markdown](../Intro-to-Markdown)
+- [Intro to Markdown](../Intro-to-GRE-article-syntax)
