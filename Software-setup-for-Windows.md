@@ -1,3 +1,5 @@
+The following steps are demonstrated in this short video: [GRE software setup for Windows](https://www.youtube.com/watch?v=ujzkeNbCxJA)
+
 # VSCode
 
 VSCode is a powerful text editor that integrates with GitHub and also has a built-in terminal for running Hugo commands.  GRE editors use VSCode to create and edit garden articles.
