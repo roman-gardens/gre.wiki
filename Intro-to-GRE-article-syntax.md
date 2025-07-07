@@ -26,8 +26,8 @@ The front matter must appear at the very top of the file.  It starts with a line
 * `type` defines whether the page describes a `garden`, `place`, or `person`
 * `title` is the name of the garden, place, or person being described
 * `latlon` defines a point location for a garden (when known)
-* `author` is the main author of the text of the page.  If more than one, separate the names with a comma followed by a space `, `
-* `contributor` is anyone who contributed significantly to the article (for example, the editor of the file)
+* `author` is the main author of the text of the page  If multiple names, separate with a comma followed by a space `, `
+* `contributor` is anyone who contributed significantly to the article, such as the editor of the file.  If multiple names, separate with a comma followed by a space `, `
 * `date` (automatically generated) is the date the file was created
 * `modified` is the date of the latest modification to the file
 * `draft` indicates whether the article is still a draft, not yet ready for publication
