@@ -29,9 +29,8 @@ The front matter must appear at the very top of the file.  It starts with a line
 * `author` is the main author of the text of the page  If multiple names, separate with a comma followed by a space `, `
 * `contributor` is anyone who contributed significantly to the article, such as the editor of the file.  If multiple names, separate with a comma followed by a space `, `
 * `date` (automatically generated) is the date the file was created
-* `modified` is the date of the latest modification to the file
+* `modified` is the date of the latest modification to the file, and should be updated whenever the file is significantly updated
 * `draft` indicates whether the article is still a draft, not yet ready for publication
-
 
 # Markdown
 
