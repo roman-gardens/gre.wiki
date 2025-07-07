@@ -1,4 +1,4 @@
-Each GRE garden article is stored in a single Markdown file which starts with front matter, and may also contain Hugo shortcodes.  Each of these are described below.
+Each GRE garden article is stored in a single Markdown file which starts with front matter, and may also contain Hugo shortcodes.  Each of these components are described below.
 
 # Front matter
 
