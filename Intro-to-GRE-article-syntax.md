@@ -80,7 +80,7 @@ Lists of keyword shortcodes look like this:
 
 GRE uses Hugo to convert these shortcodes into links based on the contents of [keyword.csv](https://github.com/roman-gardens/gre/blob/main/assets/keywords.csv), automatically figuring out which vocabulary and ID to link to:
 
-![image](https://github.com/user-attachments/assets/dda1d224-91d3-466b-86c0-6ca833a2f500)
+![image](https://github.com/user-attachments/assets/c62b37f6-a7cd-42c6-a9e0-e1ff60292d75)
 
 Notice that, while the full AAT term is "mosaics (visual works)", it is not necessary to add the parenthetical in the source code of the page, unless there are multiple terms in the `keyword.csv` that have the same root (currently, just "exedrae", "podiums", and "triclinia").
 
@@ -100,4 +100,6 @@ Additionally, GRE people pages (for contributors to the project) uses IDs to lin
 - {{< id vocab="ORCID" id="0000-0002-1628-615X" name="AMINA-AICHA MALEK" >}}
 - {{< id vocab="WorldCat" id="E39PBJv8CFc7mdbWrDBjtVPfbd" name="Amina-Aïcha Malek" >}}
 ```
-![image](https://github.com/user-attachments/assets/691ed637-5cc7-416d-bb4a-bac190b65016)
+
+![image](https://github.com/user-attachments/assets/55e85e74-7636-42a8-8d47-899d98cf97e3)
+
