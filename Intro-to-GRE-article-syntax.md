@@ -52,9 +52,10 @@ All shortcodes begin with `{{< ` and end with ` >}}` so that Hugo will recognize
 
 ## Images
 
-Image shortcodes look like this:
+Image shortcodes look like this (with a linebreak added for readability):
 ```
-{{< image file="agora1.png" caption="Fig. 1: Agora of the Italians, reconstructed plan" credit="Drawing by M. Trümper." alt="" >}}
+{{< image file="agora1.png" caption="Fig. 1: Agora of the Italians, reconstructed plan"
+    credit="Drawing by M. Trümper." alt="" >}}
 ```
 
 The `image` shortcode uses the following parameters:
