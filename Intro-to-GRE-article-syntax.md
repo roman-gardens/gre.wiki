@@ -83,7 +83,7 @@ GRE uses Hugo to convert these shortcodes into links based on the contents of [k
 
 ![image](https://github.com/user-attachments/assets/c62b37f6-a7cd-42c6-a9e0-e1ff60292d75)
 
-Notice that, while the full AAT term is "mosaics (visual works)", it is not necessary to add the parenthetical in the source code of the page, unless there are multiple terms in the `keyword.csv` that have the same root (currently, just "exedrae", "podiums", and "triclinia").
+Notice that, while the full AAT term is "mosaics (visual works)", it is not necessary to add the parenthetical in the source code of the page, unless there are multiple terms in the `keyword.csv` that have the same root (currently, just "exedrae", "podiums", and "triclinia").  In general, AAT uses the plural form of a term, but it is always good to check with the list in [keyword.csv](https://github.com/roman-gardens/gre/blob/main/assets/keywords.csv).
 
 ## Linked IDs
 
@@ -104,4 +104,4 @@ Additionally, GRE people pages (for contributors to the project) uses IDs to lin
 
 ![image](https://github.com/user-attachments/assets/55e85e74-7636-42a8-8d47-899d98cf97e3)
 
-When creating an id shortcode, the name should be the form of the name used by the linked website.
+When creating an id shortcode, the name should be the form of the name used by the linked website.  If you are wondering why the "id" shortcode requires more parameters that keywords, that's because the place ids are relatively unique, often representing the garden itself, and thus appearing just once within all of GRE.  Whereas a keyword might be applied across many different gardens.
