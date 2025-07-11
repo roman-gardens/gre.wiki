@@ -31,6 +31,8 @@ Hugo is a static website generator.  GRE editors use Hugo to preview the website
 
 If it says it doesn't recognize the command, try restarting VSCode and running the `hugo version` command again.
 
+Note: In the future, whenever we need upgrade to a newer version of Hugo, we can use the command `winget upgrade hugo`
+
 # GitHub
 
 The "Gardens of the Roman Empire" (GRE) project files are hosted on GitHub.  To make contributions to GRE, you will need a (free) GitHub account.
