@@ -50,6 +50,8 @@ For the GRE project, we have created some custom Hugo "shortcodes" to help norma
 
 All shortcodes begin with `{{< ` and end with ` >}}` so that Hugo will recognize them.
 
+The `gre` repo has been [customized](https://github.com/roman-gardens/gre/blob/main/.vscode/gre.code-snippets) to enable keyboard shortcuts for adding these shortcodes.  Simply type `image`, `keyword` (or just `kw`), or `id` then press `CTRL-SPACE` and press enter.
+
 ## Images
 
 Image shortcodes look like this (with a linebreak added for readability):
@@ -57,6 +59,8 @@ Image shortcodes look like this (with a linebreak added for readability):
 {{< image file="agora1.png" caption="Fig. 1: Agora of the Italians, reconstructed plan"
     credit="Drawing by M. Trümper." alt="" >}}
 ```
+
+To add a new image shortcode, add a blank line, type `image`, then press `CTRL-SPACE` and press enter.
 
 The `image` shortcode uses the following parameters:
 * `file` is the name of the image file (usually .jpg or .png) that is stored in the separate `gre-images` repository on GitHub.
@@ -78,6 +82,8 @@ Lists of keyword shortcodes look like this:
 - {{< keyword "porticoes" >}}
 - {{< keyword "Marcus Aurelius" >}}
 ```
+
+To add a new keyword shortcode, add a blank line, type `keyword` (or just `kw`), then press `CTRL-SPACE` and press enter.
 
 GRE uses Hugo to convert these shortcodes into links based on the contents of [keyword.csv](https://github.com/roman-gardens/gre/blob/main/assets/keywords.csv), automatically figuring out which vocabulary and ID to link to:
 
@@ -103,5 +109,7 @@ Additionally, GRE people pages (for contributors to the project) uses IDs to lin
 ```
 
 ![image](https://github.com/user-attachments/assets/55e85e74-7636-42a8-8d47-899d98cf97e3)
+
+To add a new id shortcode, add a blank line, type `id`, then press `CTRL-SPACE` and press enter.
 
 When creating an id shortcode, the name should be the form of the name used by the linked website.  (If you are wondering why the "id" shortcode requires more parameters that keywords, that's because the place ids are relatively unique, often representing the garden itself, and thus appearing just once within all of GRE.  Whereas a keyword might be applied across many different gardens.)
