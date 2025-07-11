@@ -114,4 +114,4 @@ Additionally, GRE people pages (for contributors to the project) uses IDs to lin
 
 To add a new id shortcode, add a blank line, type `id`, then press `CTRL-SPACE` and press enter.
 
-When creating an id shortcode, the name should be the form of the name used by the linked website.  (If you are wondering why the "id" shortcode requires more parameters that keywords, that's because the place ids are relatively unique, often representing the garden itself, and thus appearing just once within all of GRE.  Whereas a keyword might be applied across many different gardens.)
+When creating an id shortcode, the name should be the form of the name used by the linked website.  (If you are wondering why the "id" shortcode requires more parameters that keywords, that's because the place and people ids are relatively unique, representing a single garden or person, and thus appearing on just a single page within all of GRE.  Whereas a keyword might be applied across many different gardens.)
