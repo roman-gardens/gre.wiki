@@ -19,10 +19,12 @@ The second option is to use Hugo to generate a local copy of the website, and vi
 - In VS Code, open the terminal ("View" menu > "Terminal")
 - Type the command `hugo server -D` and press `ENTER` (the `-D` tells hugo to include drafts)
 - It may take several seconds for Hugo to build the site and start the server.  When it is ready, you should see the message:
-    -  ```Web Server is available at http://localhost:1313/ (bind address 127.0.0.1)
-        Press Ctrl+C to stop```
+    ```
+    Web Server is available at http://localhost:1313/ (bind address 127.0.0.1)
+    Press Ctrl+C to stop
+    ```
 - Control-click the `http://localhost:1313` URL in the terminal to open the link in your web browser
-- You should the page as it would appear on the real website, except it is just running on your local computer.
+- You should see the page as it would appear on the real website -- except it is just running on your local computer.
 
 
 
