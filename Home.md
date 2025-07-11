@@ -5,3 +5,4 @@ Welcome to the GRE wiki, which will contain documentation for creating, editing,
 - [Software setup for Windows](Software-setup-for-Windows)
 - [Setting up your own copy of GRE](Setting-up-your-own-copy-of-GRE)
 - [Intro to GRE article syntax](Intro-to-GRE-article-syntax)
+- [Intro to VS Code](Intro-to-VS-Code)
