@@ -85,11 +85,11 @@ Lists of keyword shortcodes look like this:
 
 To add a new keyword shortcode, add a blank line, type `keyword` (or just `kw`), then press `CTRL-SPACE` and press enter.
 
-GRE uses Hugo to convert these shortcodes into links based on the contents of [keyword.csv](https://github.com/roman-gardens/gre/blob/main/assets/keywords.csv), automatically figuring out which vocabulary and ID to link to:
+GRE uses Hugo to convert these shortcodes into links, automatically figuring out which vocabulary and ID to link to:
 
 ![image](https://github.com/user-attachments/assets/c62b37f6-a7cd-42c6-a9e0-e1ff60292d75)
 
-Notice that, while the full AAT term is "mosaics (visual works)", it is not necessary to add the parenthetical in the source code of the page, unless there are multiple terms listed in `keyword.csv` that have the same root (currently, just "exedrae", "podiums", and "triclinia").  In general, AAT uses the plural form of a term, but it is always good to check the [current list of GRE keywords](https://roman-gardens.github.io/meta/#linkedkeywords)
+Notice that, while the full AAT term is "mosaics (visual works)", it is not necessary to add the parenthetical in the source code of the page, unless there are multiple terms listed in `keyword.csv` that have the same root (currently, just "exedrae", "podiums", and "triclinia").  In general, AAT uses the plural form of a term, but it is always good to check the [current list of GRE keywords](https://roman-gardens.github.io/meta/#linkedkeywords).  (Changes to the list of GRE keywords can be made by editing the [keyword.csv](https://github.com/roman-gardens/gre/blob/main/assets/keywords.csv) file.)
 
 ## Linked IDs
 
