@@ -2,7 +2,9 @@ GRE recommends the use of VS Code (Microsoft's Visual Studio Code) for working w
 
 First, make sure you have completed the steps in [Setting up your own copy of GRE](Setting-up-your-own-copy-of-GRE).
 
-Once you have done that, whenever you open VS Code, it should remember where you left off, with all the files you had open in your last session.  If you do not see them, try clicking the "Explorer" icon (top icon on the left) <img width="52" height="54" alt="image" src="https://github.com/user-attachments/assets/3e7c0973-7d1e-49db-9673-cf08037c51b6" />
+Once you have done that, whenever you open VS Code, it should remember where you left off, with all the files you had open in your last session.  If you do not see them, try clicking the "Explorer" icon (top icon on the left):
+
+<img width="52" height="54" alt="image" src="https://github.com/user-attachments/assets/3e7c0973-7d1e-49db-9673-cf08037c51b6" />
 
 You can also restore a previous session by going to the "File" menu and clicking "Open Recent".
 
