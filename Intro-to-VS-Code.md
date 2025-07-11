@@ -26,5 +26,40 @@ The second option is to use Hugo to generate a local copy of the website, and vi
 - Control-click the `http://localhost:1313` URL in the terminal to open the link in your web browser
 - You should see the page as it would appear on the real website -- except it is just running on your local computer.
 
+## Making edits
+
+When you make edits in VS Code, you will see a white circle on the tab at the top, to the right of the filename:
+
+<img width="307" height="58" alt="image" src="https://github.com/user-attachments/assets/0f528502-2699-4e0b-ba19-0cbfb10e02a5" />
+
+This white circle indicates that there are unsaved edits to the page.
+
+- Press CTRL-S to save your changes to the file
+
+The white circle should disappear, but now you should see a blue circle with a number on the "Source Control" icon on the left:
+
+<img width="56" height="51" alt="image" src="https://github.com/user-attachments/assets/84237e1e-5a6b-4a12-b5c2-54c21a1fc728" />
+
+The number indicates how many files have been updated.  To review your changes:
+
+- Click the "Source Control" icon
+- You should see a list of files under the heading "Changes"
+- Click the filename to see a "diff", showing the file before and after.
+
+Red highlighting shows lines that have been deleted.  Green highlighting shows lines that have been added.  If you changed some of the text on a line, it may be represented as a deletion and an addition.
+
+The "diff" may be viewed inline, or as separate before/after views.  To toggle between these options, click the "..." icon at the top right and toggle the "inline view" on or off, depending on your preference.
+
+If the changes look good, you can follow these steps to move the updates up to your copy of GRE on GitHub:
+
+- In the "Source Control" panel on the left, click the `+` to the right of the filename to "stage" the change
+- (Repeat as needed for other files, or click the `+` to the right of the "Changes" header to stage them all at once)
+- Type a short message that broadly describes your changes.  There is no need to go into detail, because every line change is tracked.  A good commit message might be something like one of the following:
+    - "Reviewed gardens in Achaea"
+    - "Added keywords in Nemausus"
+    - "Fixed typos"
+- Click the "Commit" button
+- Click the "Sync Changes" button -- this will push your changes up to the GRE repo in your GitHub account.
+
 
 
