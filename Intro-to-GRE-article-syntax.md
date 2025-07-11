@@ -65,7 +65,7 @@ To add a new image shortcode, add a blank line, type `image`, then press `CTRL-S
 The `image` shortcode uses the following parameters:
 * `file` is the name of the image file (usually .jpg or .png) that is stored in the separate `gre-images` repository on GitHub.
 * `caption` is the image caption that will appear below the image.
-* `credit` gives credit to the image photographer, drawing artist, etc.
+* `credit` appears after the caption, and gives credit to the image photographer, drawing artist, etc.
 * `alt` is usually blank, since the basic information should already be stated in the caption.  However, [alt text](https://webaim.org/techniques/alttext/) could contain additional information that would helpful to someone who cannot view the image.
 
 When Hugo builds the website, it will convert this into more complex HTML and Javascript code that will display a smaller version of the image (with caption and credit) that can be clicked to view the larger image.
@@ -89,7 +89,7 @@ GRE uses Hugo to convert these shortcodes into links based on the contents of [k
 
 ![image](https://github.com/user-attachments/assets/c62b37f6-a7cd-42c6-a9e0-e1ff60292d75)
 
-Notice that, while the full AAT term is "mosaics (visual works)", it is not necessary to add the parenthetical in the source code of the page, unless there are multiple terms listed in `keyword.csv` that have the same root (currently, just "exedrae", "podiums", and "triclinia").  In general, AAT uses the plural form of a term, but it is always good to check with the list in [keyword.csv](https://github.com/roman-gardens/gre/blob/main/assets/keywords.csv).
+Notice that, while the full AAT term is "mosaics (visual works)", it is not necessary to add the parenthetical in the source code of the page, unless there are multiple terms listed in `keyword.csv` that have the same root (currently, just "exedrae", "podiums", and "triclinia").  In general, AAT uses the plural form of a term, but it is always good to check with the list at <https://roman-gardens.github.io/test-drafts/meta/#linkedkeywords>
 
 ## Linked IDs
 
