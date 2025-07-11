@@ -89,7 +89,7 @@ GRE uses Hugo to convert these shortcodes into links based on the contents of [k
 
 ![image](https://github.com/user-attachments/assets/c62b37f6-a7cd-42c6-a9e0-e1ff60292d75)
 
-Notice that, while the full AAT term is "mosaics (visual works)", it is not necessary to add the parenthetical in the source code of the page, unless there are multiple terms listed in `keyword.csv` that have the same root (currently, just "exedrae", "podiums", and "triclinia").  In general, AAT uses the plural form of a term, but it is always good to check with the list at <https://roman-gardens.github.io/test-drafts/meta/#linkedkeywords>
+Notice that, while the full AAT term is "mosaics (visual works)", it is not necessary to add the parenthetical in the source code of the page, unless there are multiple terms listed in `keyword.csv` that have the same root (currently, just "exedrae", "podiums", and "triclinia").  In general, AAT uses the plural form of a term, but it is always good to check the [current list of GRE keywords](https://roman-gardens.github.io/meta/#linkedkeywords)
 
 ## Linked IDs
 
