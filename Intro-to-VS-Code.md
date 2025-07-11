@@ -10,7 +10,7 @@ You can also restore a previous session by going to the "File" menu and clicking
 
 ## Previewing a garden
 
-The garden articles can be found in the explorer, under "content" > "place", where they are organized by province and location.  When viewing the source code for a garden, there are two main ways of previewing what the article may look like.  One option is to use the internal Markdown Preview feature of VS Code:
+The garden articles can be found in the Explorer panel on the left, under "content" > "place", where they are organized by province and location.  When viewing the source code for a garden, there are two main ways of previewing what the article may look like.  One option is to use the internal Markdown Preview feature of VS Code:
 
 - In VS Code, press `CTRL-SHIFT-P` and then type to find "Markdown: Open Preview to the Side"
 
