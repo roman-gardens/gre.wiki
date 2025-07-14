@@ -8,7 +8,7 @@ Once you have done that, whenever you open VS Code, it should remember where you
 
 You can also restore a previous session by going to the "File" menu and clicking "Open Recent".
 
-## Previewing a garden
+## Previewing a garden with Hugo
 
 The garden articles can be found in the Explorer panel on the left, under "content" > "place", where they are organized by province and location.  When viewing the source code for a garden, there are two main ways of previewing what the article may look like.  One option is to use the internal Markdown Preview feature of VS Code:
 
