@@ -6,3 +6,8 @@ Welcome to the GRE wiki, which will contain documentation for creating, editing,
 - [Setting up your own copy of GRE](Setting-up-your-own-copy-of-GRE)
 - [Intro to VS Code](Intro-to-VS-Code)
 - [Intro to GRE article syntax](Intro-to-GRE-article-syntax)
+
+## Editing articles
+
+- [Reviewing a garden](Reviewing-a-Garden)
+- [Creating a new garden](Creating-a-new-garden)
