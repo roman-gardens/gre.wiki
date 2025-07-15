@@ -9,5 +9,5 @@ Welcome to the GRE wiki, which will contain documentation for creating, editing,
 
 ## Editing articles
 
-- [Reviewing a garden](Reviewing-a-Garden)
+- [Reviewing a garden](Reviewing-a-garden)
 - [Creating a new garden](Creating-a-new-garden)
