@@ -46,7 +46,7 @@ The heading of this section may need to be renamed from "House Description" to "
 - Remove any editorial comments, addressing them as needed.
 - Remove any italics, which are marked with asterisks `*like this*`
 
-# Maps, Plans, and Images
+## Maps, Plans, and Images
 
 Check the localhost preview of the website to make sure that any images are linked properly.  If there are any broken images that do load, let us know.
 
