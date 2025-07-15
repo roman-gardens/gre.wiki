@@ -51,6 +51,10 @@ The heading of this section may need to be renamed from "House Description" to "
 - Remove any editorial comments, addressing them as needed.
 - Remove any italics, which are marked with asterisks `*like this*`
 
+## Places
+
+Remove any linked places that are actually for the higher-level province/place.  The garden article should only contain linked places for the specific garden or site of the garden.  You can try to [search Pleiades for the site](https://pleiades.stoa.org/), but note that in most cases, there will not yet be a Pleiades entry except for the more famous sites/gardens.  (We aim to eventually create new Pleiades entries for the GRE gardens.)
+
 ## Front Matter
 - Set `title` should have the title as it should appear on the website
     - The title should be brief, but descriptive
