@@ -22,7 +22,7 @@ This would be better (the longer names would still appear in the `title` in the 
 Previously, garden articles were written to include details about the province or place, and this information was duplicated across many garden articles.  Now, this information should be moved out of the garden articles and into the page for the province/place.  The garden will still be linked to the province/place based on the directory structure of the repo.
 
 - Before deleting any province/place information from the garden, make sure it exists in the `_index.md` file of the province/place folder that contains the garden.
-- Once that has been confirmed that this information exists in the corresponding place, delete any the following sections from the garden article:
+- Once that has been confirmed that this information exists in the corresponding province/place article, delete any the following sections from the garden article:
     - Province
     - Province Description
     - Location
@@ -34,7 +34,14 @@ Previously, garden articles were written to include details about the province o
 
 ## Move keywords
 
-The "Keywords" section should be moved down to just after "Bibliography", and before "Places"
+The "Keywords" section should be moved down to just after "Bibliography", and before "Places".
+
+Add any additional keywords, based on terms found in the description.  For a list of official GRE keywords, see [https://roman-gardens.github.io/meta/#linkedkeywords](https://roman-gardens.github.io/meta/#linkedkeywords)
+
+To add a new keyword:
+- Add a blank line after the existing keywords
+- Type `kw` (or `keyword`), then press CTRL-SPACE and press enter
+- Type the new keyword between the double quotes
 
 ## Garden Description
 
@@ -42,7 +49,7 @@ The heading of this section may need to be renamed from "House Description" to "
 
 - Review the text of the description.
 - Remove any editorial comments, addressing them as needed.
-- Remove
+- Remove any italics, which are marked with asterisks `*like this*`
 
 ## Front Matter
     - `title` should have the title as it should appear on the website
