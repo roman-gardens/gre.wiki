@@ -2,7 +2,7 @@ To review a draft article for a garden, several page elements should be checked.
 
 ## Filenames
 
-File and directory names should only include plain lowercase letters, numbers, underscores, and hyphens.  Garden filenames should always end with the `.md` extension.  There should be no other punctuation!  If necessary, right-click a folder/file in the VS Code explorer panel to rename it.  The filename of a garden should be relatively short, enough to distinguish it from other gardens in the same directory.
+File and directory names should only include plain lowercase letters, numbers, underscores, and hyphens.  Garden filenames should always end with the `.md` extension.  There should be no other punctuation!  If necessary, right-click a folder/file in the VS Code explorer panel to rename it.  The filename of a garden should be relatively short, enough to distinguish it from other gardens in the same directory.  In most cases, GRE prefers to use the Roman name of places, but the English name of gardens.
 
 For example, instead of:
 
