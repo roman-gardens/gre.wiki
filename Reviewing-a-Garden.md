@@ -1,4 +1,4 @@
-To review a draft article for a garden, several page elements should be checked.
+To review a draft article for a garden, several page elements should be checked.  You can [preview the article as it will appear on the website using Hugo](https://github.com/roman-gardens/gre/wiki/Intro-to-VS-Code#previewing-a-garden-with-hugo).
 
 ## Filenames
 
@@ -36,9 +36,9 @@ Previously, garden articles were written to include details about the province o
 
 The "Keywords" section should be moved down to just after "Bibliography", and before "Places".
 
-Add any additional keywords, based on terms found in the description.  For a list of official GRE keywords, see [https://roman-gardens.github.io/meta/#linkedkeywords](https://roman-gardens.github.io/meta/#linkedkeywords)
+In the `localhost` version of the webpage, look for any keywords that do not have a corresponding blue link to AAT.  If the blue link is missing, then it might be necessary to pluralize the term so that it exactly matches the [list of official GRE keywords](https://roman-gardens.github.io/meta/#linkedkeywords).  Note that there are also some terms like "literary gardens" that GRE uses that are not AAT terms -- these will eventually be added to the GRE list.
 
-To add a new keyword:
+Add any additional keywords based on the description text.  To add a new keyword:
 - Add a blank line after the existing keywords
 - Type `kw` (or `keyword`), then press CTRL-SPACE and press enter
 - Type the new keyword between the double quotes
@@ -52,8 +52,10 @@ The heading of this section may need to be renamed from "House Description" to "
 - Remove any italics, which are marked with asterisks `*like this*`
 
 ## Front Matter
-    - `title` should have the title as it should appear on the website
-        - The title should be brief, but descriptive
-    - `type: garden`
-    - add your name to `contributor` (separate multiple names with comma followed by a single space)
-    - set the `modified` date to today (always use YYYY-MM-DD format)
+- Set `title` should have the title as it should appear on the website
+    - The title should be brief, but descriptive
+- Set `type: garden` for all garden articles
+- Add your name to `contributor` (separate multiple names with comma followed by a single space)
+- If the article text was translated, add a `translator` (between the `author` and `contributor` lines)
+- Set the `modified` date to today (always use YYYY-MM-DD format)
+- set `draft: false` if the article is ready to be published (otherwise leave it `true`)
