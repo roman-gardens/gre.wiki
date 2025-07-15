@@ -54,7 +54,7 @@ In the `localhost` version of the webpage, look for any keywords that do not hav
 
 Add any additional keywords based on the description text.  To add a new keyword:
 - Add a blank line after the existing keywords
-- Type `kw` (or `keyword`), then press CTRL-SPACE and press enter
+- Type `kw` (or `keyword`), then press CTRL-SPACE and press ENTER to select "GRE keyword shortcut"
 - Type the new keyword between the double quotes
 
 ## Garden Description
@@ -69,10 +69,29 @@ The heading of this section may need to be renamed from "House Description" to "
 
 Remove any linked places that are actually for the higher-level province/place.  The garden article should only contain linked places for the specific garden or site of the garden.  You can try to [search Pleiades for the site](https://pleiades.stoa.org/), but note that in most cases, there will not yet be a Pleiades entry except for the more famous sites/gardens.  (We aim to eventually create new Pleiades entries for the GRE gardens.)
 
+To add a new linked place ID:
+- Add a blank line after the existing keywords
+- Type `id`, then press CTRL-SPACE and press ENTER to select "GRE id shortcut"
+- Type the new keyword between the double quotes
+
+## Comment-out any empty sections
+
+If there are any empty sections for which there is no content, "comment-out" the section heading by putting HTML comment tags around the heading (`<!-- ` before the heading and ` -->` after). This will prevent those headings from displaying on the website.
+
+For example, here the "Maps" and "Plans" sections have been commented out:
+```
+<!-- ## Maps -->
+
+<!-- ## Plans -->
+```
+
 ## Front Matter
 - Set `title` should have the title as it should appear on the website
+    - Title Case with proper punctuation as needed
+    - Use proper diacritics (accents, etc.) as needed (unlike the filename, which should be plain letters only)
     - The title should be brief, but descriptive
 - Set `type: garden` for all garden articles
+- Set `author` to the main author or co-authors of the garden text
 - Add your name to `contributor` (separate multiple names with comma followed by a single space)
 - If the article text was translated, add a `translator` (between the `author` and `contributor` lines)
 - Set the `modified` date to today (always use YYYY-MM-DD format)
