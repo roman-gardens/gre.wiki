@@ -32,7 +32,15 @@ Previously, garden articles were written to include details about the province o
     - Garden (if it just restates the page title that exists in the front matter)
     - House (if it just restates the page title that exists in the front matter)
 
-## Move keywords
+## Bibliography
+
+Check the bibliography section for formatting -- view the `localhost` version of the page in your web browser.
+- GRE generally uses [AJA style](https://ajaonline.org/submissions/references/) (American Journal of Archaeology)
+- Use `*asterisks*` to italicize book titles, journal titles, etc.
+- Links to WorldCat can be added with the following example syntax:
+`[(worldcat)](https://search.worldcat.org/title/940998520)`
+
+## Keywords
 
 The "Keywords" section should be moved down to just after "Bibliography", and before "Places".
 
