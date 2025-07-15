@@ -7,6 +7,7 @@ Next, type the command `hugo new <PATH> -k garden` and press `ENTER`, replacing 
 ```
 hugo new place/italia/ostia/house-of-the-rising-sun.md -k garden
 ```
+When specifying the path and filename, only use letters, numbers, and hyphens (some older entries use underscores) and end the filename with the `.md extension`.  Follow the [guidelines for filenames](https://github.com/roman-gardens/gre/wiki/Reviewing-a-Garden#filenames).
 
 The `-k` parameter tells Hugo what "kind" of file we want to create, so that it can use the corresponding template.
 
@@ -14,3 +15,7 @@ Note that, if the `italia` and `ostia` directories do not already exist, then th
 ```
 hugo new place/italia/my-new-place/_index.md -k place
 ```
+
+## Editing the new file
+
+When editing a newly-created file, be sure to check the `title` in the front matter.  It will be generated based on the path/file name, title-cased and with spaces instead of hyphens or underscores, but will likely need further attention.
