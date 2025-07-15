@@ -17,6 +17,12 @@ This would be better (the longer names would still appear in the `title` in the 
     - house-2.md
     - house-of-the-lion.md
 
+## Dates
+
+If the garden description mentions any dates for the garden, these should be in the "Dates" section at the top of the article.
+
+If the dates of the excavation are known, these can be listed in an "Excavation Dates" section just below the "Dates" section.
+
 ## Delete Province/Place information
 
 Previously, garden articles were written to include details about the province or place, and this information was duplicated across many garden articles.  Now, this information should be moved out of the garden articles and into the page for the province/place.  The garden will still be linked to the province/place based on the directory structure of the repo.
