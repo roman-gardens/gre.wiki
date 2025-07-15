@@ -19,7 +19,7 @@ This would be better (the longer names would still appear in the `title` in the 
 
 ## Dates
 
-If the garden description mentions any dates for the garden, these should be in the "Dates" section at the top of the article.
+If the garden description mentions any dates for the garden, these should be in the "Dates" section at the top of the article.  This section may need to be moved from further down in the file, as it was previously entered just before the bibliography.
 
 If the dates of the excavation are known, these can be listed in an "Excavation Dates" section just below the "Dates" section.
 
@@ -37,6 +37,20 @@ Previously, garden articles were written to include details about the province o
     - Sublocation Description
     - Garden (if it just restates the page title that exists in the front matter)
     - House (if it just restates the page title that exists in the front matter)
+
+## Garden Description
+
+The heading of this section may need to be renamed from "House Description" to "Garden Description".
+
+- Review the text of the description.
+- Remove any editorial comments, addressing them as needed.
+- Remove any italics, which are marked with asterisks `*like this*`
+
+# Maps, Plans, and Images
+
+Check the localhost preview of the website to make sure that any images are linked properly.  If there are any broken images that do load, let us know.
+
+(We still need to write guidelines for images and image captions.)
 
 ## Bibliography
 
@@ -56,14 +70,6 @@ Add any additional keywords based on the description text.  To add a new keyword
 - Add a blank line after the existing keywords
 - Type `kw` (or `keyword`), then press CTRL-SPACE and press ENTER to select "GRE keyword shortcut"
 - Type the new keyword between the double quotes
-
-## Garden Description
-
-The heading of this section may need to be renamed from "House Description" to "Garden Description".
-
-- Review the text of the description.
-- Remove any editorial comments, addressing them as needed.
-- Remove any italics, which are marked with asterisks `*like this*`
 
 ## Places
 
