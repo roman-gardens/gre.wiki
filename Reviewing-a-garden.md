@@ -1,3 +1,18 @@
+## Always work from the latest version of the repo
+
+Before beginning an editing session, it is a good idea to make sure that you are working with the latest versions of all the files.  This involves two steps:
+
+1. Go to your fork of the repo on GitHub.  If it says that your branch is "behind" the main repo, then click the "Sync fork" button, then click the "Update branch" button:
+
+https://github.com/user-attachments/assets/e07741d3-0fae-4821-bc9a-5ed16078054c
+
+2. In VSCode, look in the bottom left corner.  If you see a number next to the down arrow, that means there are that many updates to be brought down to your local computer.  Click it to download the changes.
+
+<img width="378" height="155" alt="image" src="https://github.com/user-attachments/assets/7c3e4af0-c4cc-40d6-9264-3d16dfc4055d" />
+
+
+# Reviewing a garden
+
 To review a draft article for a garden, several page elements should be checked.  You can [preview the article as it will appear on the website using Hugo](https://github.com/roman-gardens/gre/wiki/Intro-to-VS-Code#previewing-a-garden-with-hugo).
 
 ## Filenames
