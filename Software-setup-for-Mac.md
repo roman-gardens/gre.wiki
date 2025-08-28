@@ -1,4 +1,4 @@
-The following steps are demonstrated in this short video: [GRE software setup for Windows](https://www.youtube.com/watch?v=ujzkeNbCxJA)
+<!--The following steps are demonstrated in this short video: [GRE software setup for Windows](https://www.youtube.com/watch?v=ujzkeNbCxJA)-->
 
 # VSCode
 
@@ -24,14 +24,15 @@ Git is a version control system that tracks changes to files.  VSCode provides a
 
 Hugo is a static website generator.  GRE editors use Hugo to preview the website on their local computer before contributing their edits to the project.
 
-- In the VSCode terminal, enter the following command
-    - `winget install Hugo.Hugo`
+- In the VSCode terminal, enter one of the following commands:
+    - If you have Howebrew: `brew install hugo`
+    - If you have MacPorts: `sudo port install hugo`
 - Test your installation by entering
     - `hugo version`
 
 If it says it doesn't recognize the command, try restarting VSCode and running the `hugo version` command again.
 
-Note: In the future, whenever we need upgrade to a newer version of Hugo, we can use the command `winget upgrade hugo`
+<!--Note: In the future, whenever we need upgrade to a newer version of Hugo, we can use the command `winget upgrade hugo`-->
 
 # GitHub
 
