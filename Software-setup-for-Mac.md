@@ -13,8 +13,9 @@ VSCode is a powerful text editor that integrates with GitHub and also has a buil
 
 Git is a version control system that tracks changes to files.  VSCode provides a graphical user interface for tracking changes, but requires Git behind the scenes.
 
-- In VSCode, go to the "View" menu, select "Terminal", and enter the following command
-    - `winget install --id Git.Git -e --source winget`
+- In VSCode, go to the "View" menu, select "Terminal", and enter one of the following commands:
+    - If you have Howebrew: `brew install git`
+    - If you have MacPorts: `sudo port install git`
 - Close and restart VSCode (this is necessary for the following commands to work)
 - Set your name and e-mail address with the following commands (use the same e-mail that you use to sign up for GitHub below)
     - `git config --global user.name "John Doe"`
