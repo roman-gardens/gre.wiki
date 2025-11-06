@@ -26,7 +26,7 @@ Git is a version control system that tracks changes to files.  VSCode provides a
 Hugo is a static website generator.  GRE editors use Hugo to preview the website on their local computer before contributing their edits to the project.
 
 - In the VSCode terminal, enter one of the following commands:
-    - If you have Howebrew: `brew install hugo`
+    - If you have Homebrew: `brew install hugo`
     - If you have MacPorts: `sudo port install hugo`
 - Test your installation by entering
     - `hugo version`
