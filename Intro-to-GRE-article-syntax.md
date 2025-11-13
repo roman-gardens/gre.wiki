@@ -56,17 +56,22 @@ The `gre` repo has been [customized](https://github.com/roman-gardens/gre/blob/m
 
 Image shortcodes look like this (with a linebreak added for readability):
 ```
-{{< image file="agora1.png" caption="Fig. 1: Agora of the Italians, reconstructed plan"
+{{< image file="agora1.png" url="" caption="Fig. 1: Agora of the Italians, reconstructed plan"
     credit="Drawing by M. Trümper." alt="" >}}
+{{< image file="" url="https://worldarchitecture.artinterp2.org/files/original/24d24c5c8f57.jpg" caption="Fig. 2: Photo of the Agora of the Italians"
+    credit="Photo by W. Jashemski" alt="" >}}
 ```
 
 To add a new image shortcode, add a blank line, type `image`, then press `CTRL-SPACE` and press enter.
 
 The `image` shortcode uses the following parameters:
 * `file` is the name of the image file (usually .jpg or .png) that is stored in the separate `gre-images` repository on GitHub.
+* `url` is the full URL to an image hosted on another website.
 * `caption` is the image caption that will appear below the image.
 * `credit` appears after the caption, and gives credit to the image photographer, drawing artist, etc.
 * `alt` is usually blank, since the basic information should already be stated in the caption.  However, [alt text](https://webaim.org/techniques/alttext/) could contain additional information that would helpful to someone who cannot view the image.
+
+An image should use either the `file` or the `url` attribute -- not both.
 
 When Hugo builds the website, it will convert this into more complex HTML and Javascript code that will display a smaller version of the image (with caption and credit) that can be clicked to view the larger image.
 
