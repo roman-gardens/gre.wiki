@@ -32,6 +32,20 @@ This would be better (the longer names could still appear in the `title` in the 
     - house_2.md
     - house_of_the_lion.md
 
+## Front Matter
+
+- Set `title` should have the title as it should appear on the website
+    - Title Case with proper punctuation as needed
+    - Use proper diacritics (accents, etc.) as needed (unlike the filename, which should be plain letters only)
+    - The title should be brief, but descriptive, and unique within the province/sublocation
+- Set `type: garden` for all garden articles
+- Set `author` to the main author or co-authors of the garden text
+- Add your name to `contributor` (separate multiple names with comma followed by a single space)
+- If the article text was translated, add a `translator` (between the `author` and `contributor` lines)
+    - If the text was not translated, delete the `translator` line
+- Set the `modified` date to today (always use YYYY-MM-DD format)
+- set `draft: false` if the article is ready to be published (otherwise leave it `true`)
+
 ## Dates
 
 If the garden description mentions any dates for the garden, these should be in the "Dates" section at the top of the article.  This section may need to be moved from further down in the file, as it was previously entered just before the bibliography.
@@ -105,15 +119,3 @@ For example, here the "Maps" and "Plans" sections have been commented out:
 
 <!-- ## Plans -->
 ```
-
-## Front Matter
-- Set `title` should have the title as it should appear on the website
-    - Title Case with proper punctuation as needed
-    - Use proper diacritics (accents, etc.) as needed (unlike the filename, which should be plain letters only)
-    - The title should be brief, but descriptive
-- Set `type: garden` for all garden articles
-- Set `author` to the main author or co-authors of the garden text
-- Add your name to `contributor` (separate multiple names with comma followed by a single space)
-- If the article text was translated, add a `translator` (between the `author` and `contributor` lines)
-- Set the `modified` date to today (always use YYYY-MM-DD format)
-- set `draft: false` if the article is ready to be published (otherwise leave it `true`)
