@@ -3,11 +3,11 @@ To add a new garden article, we can run a Hugo command that will create a file b
 First, open the terminal:
 - In VS Code, open the terminal ("View" menu > "Terminal")
 
-Next, type the command `hugo new <PATH> -k garden` and press `ENTER`, replacing `<PATH>` with the full path to the new file, starting from the `content` directory.  For example, to create a garden file called "house-of-the-rising-sun.md" in Ostia, Italia:
+Next, type the command `hugo new <PATH> -k garden` and press `ENTER`, replacing `<PATH>` with the full path to the new file, starting from the `content` directory.  For example, to create a garden file called "house_of_the_rising_sun.md" in Ostia, Italia:
 ```
-hugo new place/italia/ostia/house-of-the-rising-sun.md -k garden
+hugo new place/italia/ostia/house_of_the_rising_sun.md -k garden
 ```
-When specifying the path and filename, only use letters, numbers, and hyphens (some older entries use underscores) and end the filename with the `.md extension`.  Follow the [guidelines for filenames](https://github.com/roman-gardens/gre/wiki/Reviewing-a-Garden#filenames).
+When specifying the path and filename, only use letters, numbers, underscores, and hyphens (replace any spaces or other punctuation with a hyphen) and end the filename with the `.md extension`.  Follow the [guidelines for filenames](https://github.com/roman-gardens/gre/wiki/Reviewing-a-Garden#filenames).
 
 The `-k` parameter tells Hugo what "kind" of file we want to create, so that it can use the corresponding template.
 
@@ -18,4 +18,4 @@ hugo new place/italia/my-new-place/_index.md -k place
 
 ## Editing the new file
 
-When editing a newly-created file, be sure to check the `title` in the front matter.  It will be generated based on the path/file name, title-cased and with spaces instead of hyphens or underscores, but will likely need further attention.
+When editing a newly-created file, be sure to check the `title` in the front matter.  It will be generated based on the path/file name, title-cased and with spaces instead of underscores, but will likely need further attention.
