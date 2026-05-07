@@ -21,16 +21,16 @@ File and directory names should only include plain lowercase letters, numbers, u
 
 For example, instead of:
 
-- example-location
-    - house-1-with-large-peristyle.md
-    - house-2-with-the-apsed-pool.md
-    - the-garden-of-the-house-of-the-lion.md
+- example_location
+    - house_1_with_large_peristyle.md
+    - house_2_with_the_apsed_pool.md
+    - the_garden_of_the_house_of_the_lion.md
 
-This would be better (the longer names would still appear in the `title` in the front matter):
-- example-location
-    - house-1.md
-    - house-2.md
-    - house-of-the-lion.md
+This would be better (the longer names could still appear in the `title` in the front matter):
+- example_location
+    - house_1.md
+    - house_2.md
+    - house_of_the_lion.md
 
 ## Dates
 
