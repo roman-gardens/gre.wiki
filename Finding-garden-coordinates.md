@@ -14,6 +14,6 @@ To assist in this process, some special features are available when previewing t
 3. Search or navigate to your garden page
 4. Use the map to find the actual location of the garden.  It may help to switch to the aerial imagery view (available only on localhost for now).
 5. Ctrl-click the map to copy the coordinates at the desired location.  This copies the coordinates in the form needed in markdown.
-6. In the markdown document in VSCode, select the old coordinates (including the square brackets) and paste to replace with the new coordinates from the map.
+6. In the markdown document in VSCode, select the old coordinates (not including the square brackets) and paste to replace with the new coordinates from the map.
 7. Save the document, which should prompt Hugo to refresh the page.
 8. Check the new location on the map on localhost.
