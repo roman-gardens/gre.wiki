@@ -52,6 +52,11 @@ If the garden description mentions any dates for the garden, these should be in 
 
 If the dates of the excavation are known, these can be listed in an "Excavation Dates" section just below the "Dates" section.
 
+All dates (except for those in bibliography titles, where they should remain as published) should be written using BCE or CE after the number, for example:
+- 44 BCE
+- 117 CE
+- 27 BCE to 14 CE
+
 ## Delete Province/Place information
 
 Previously, garden articles were written to include details about the province or place, and this information was duplicated across many garden articles.  Now, this information should be moved out of the garden articles and into the page for the province/place.  The garden will still be linked to the province/place based on the directory structure of the repo.
