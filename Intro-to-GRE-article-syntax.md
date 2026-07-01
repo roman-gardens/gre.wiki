@@ -6,30 +6,26 @@ Front matter is the metadata that appears at the top of the source file for each
 
 ```
 ---
-gre_id: "ac3df48e02"
-aliases: [/id/ac3df48e02]
+slug: "ac3df48e02"
 type: garden
 title: "Grove at the shrine of Aiakos"
 latlon: [ 37.739227, 23.518981 ]
 author: Maureen Carroll
 contributor: Jane Millar, Amartya Shri
 date: 2021-04-21
-modified: 2025-06-29
 draft: false
 ---
 ```
 
 The front matter must appear at the very top of the file.  It starts with a line containing three hyphens `---` and ends with the same.  Each line in the front matter defines a metadata value for the page, as described here:
 
-* `gre_id` (automatically generated) is an internal ID for the article
-* `aliases` (automatically generated) defines any links that will point to this article, such as a "permalink" containing the ID
+* `slug` (automatically generated) is a unique ID for the article, and is used for the page's permalink
 * `type` defines whether the page describes a `garden`, `place`, or `person`
 * `title` is the name of the garden, place, or person being described
 * `latlon` defines a point location for a garden (when known)
 * `author` is the main author of the text of the page  If multiple names, separate with a comma followed by a space `, `
 * `contributor` is anyone who contributed significantly to the article, such as the editor of the file.  If multiple names, separate with a comma followed by a space `, `
 * `date` (automatically generated) is the date the file was created
-* `modified` is the date of the latest modification to the file, and should be updated whenever the file is significantly updated
 * `draft` indicates whether the article is still a draft, not yet ready for publication
 
 # Markdown
@@ -38,11 +34,11 @@ The front matter must appear at the very top of the file.  It starts with a line
 
 When we are editing the source of a GRE article using Markdown, we only see the plaintext, not the final formatting that will appear on the GRE website.  However, VSCode will automatically add some color-coding, which helps to visually distinguish various elements:
 
-![image](https://github.com/user-attachments/assets/479bae9f-caf9-42ec-aecd-0d1e5423c3b8)
+<img width="912" height="192" alt="image" src="https://github.com/user-attachments/assets/3e0cacd0-e243-40d8-94cd-9db11296a385" />
 
 On the GRE website, this would be transformed into:
 
-![image](https://github.com/user-attachments/assets/6d8dcff8-9126-4523-8104-33a12337b028)
+<img width="676" height="185" alt="image" src="https://github.com/user-attachments/assets/df4fc2d6-c69e-476c-b823-5620265910f2" />
 
 # Shortcodes
 
